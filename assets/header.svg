@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="364" viewBox="0 0 840 364" role="img" aria-labelledby="title desc">
+  <title id="title">Gabriela Oliveira — Building ideas into digital solutions.</title>
+  <desc id="desc">Systems Developer · Full Stack Enthusiast. JavaScript, TypeScript, Angular, Fluig, SQL.</desc>
+  <defs>
+    <linearGradient id="accent" gradientUnits="userSpaceOnUse" x1="56" y1="0" x2="560" y2="0">
+      <stop offset="0" stop-color="#A99AFF"/>
+      <stop offset="1" stop-color="#7AA8FF"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,'Helvetica Neue',Arial,sans-serif; text-anchor: start; }
+    .name { font-size: 15px; font-weight: 600; letter-spacing: .22em; fill: #C9C5EA; }
+    .headline { font-size: 50px; font-weight: 600; letter-spacing: -.02em; fill: #F4F3FF; }
+    .accent { fill: url(#accent); }
+    .role { font-size: 18px; font-weight: 600; fill: #DEDCF2; }
+    .stack { font-size: 16px; fill: #9A9CB8; }
+  </style>
+
+  <rect x=".5" y=".5" width="839" height="363" rx="16" fill="#10111B" stroke="#2A2C42"/>
+
+  <text class="name" x="56" y="80">GABRIELA OLIVEIRA</text>
+  <text class="headline" x="56" y="152">Building ideas</text>
+  <text class="headline accent" x="56" y="210">into digital solutions.</text>
+  <text class="role" x="56" y="298">Systems Developer · Full Stack Enthusiast</text>
+  <text class="stack" x="56" y="326">JavaScript · TypeScript · Angular · Fluig · SQL</text>
+
+  <path d="M56 254H784" stroke="#2A2C42"/>
+
+  <!-- Caminho da ideia à solução -->
+  <path d="M664 88V184H758V88" fill="none" stroke="#5B5F8C" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <rect x="638" y="62" width="52" height="52" rx="13" fill="#171926" stroke="#343652"/>
+  <!-- Código -->
+  <g transform="translate(652 76) scale(1)" fill="none" stroke="#A99AFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></g>
+  <rect x="638" y="158" width="52" height="52" rx="13" fill="#171926" stroke="#343652"/>
+  <!-- Banco de dados -->
+  <g transform="translate(652 172) scale(1)" fill="none" stroke="#A99AFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7" ry="2.5"/><path d="M5 5.5v13C5 19.9 8.1 21 12 21s7-1.1 7-2.5v-13M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/></g>
+  <rect x="732" y="158" width="52" height="52" rx="13" fill="#171926" stroke="#343652"/>
+  <!-- Integrações -->
+  <g transform="translate(746 172) scale(1)" fill="none" stroke="#A99AFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.9l7.6-3.8M8.2 13.1l7.6 3.8"/></g>
+  <rect x="732" y="62" width="52" height="52" rx="13" fill="#A99AFF" stroke="#A99AFF"/>
+  <!-- Desenvolvimento -->
+  <g transform="translate(746 76) scale(1)" fill="none" stroke="#10111B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M7 9.5l2.5 2.5L7 14.5M12.5 14.5H17"/></g>
+</svg>
