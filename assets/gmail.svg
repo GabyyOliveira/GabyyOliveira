@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="44" viewBox="0 0 118 44" role="img" aria-label="Gmail">
+  <rect x=".5" y=".5" width="117" height="43" rx="11" fill="#10111B" stroke="#3A3C5A"/>
+  <path d="M18 30V15.5l10 8 10-8V30" fill="none" stroke="#A99AFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="27.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#F4F3FF">Gmail</text>
+</svg>
